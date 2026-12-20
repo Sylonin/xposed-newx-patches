@@ -12,11 +12,12 @@ Add this repository as a patch source in Morphe Manager:
 https://morphe.software/add-source?github=Sylonin/xposed-newx-patches
 
 Then patch the NewX APKM from APKMirror, version 12.50.0-prod.01 or newer. The patch refuses
-older versions. 12.50.0-prod.01 has been tested on its own and together with
-[piko](https://github.com/crimera/piko) 3.13.0-dev.1. piko now contains the NewX patches of
-the archived piko-newx. Newer versions have not been tested. The patch finds X's code by its
-structure, not by its obfuscated names, and stops with an error instead of producing a broken
-app if something doesn't match.
+older versions. 12.53.0-prod.01 has been tested on its own and together with
+[piko](https://github.com/crimera/piko) 3.13.0-dev.3, and 12.50.0-prod.01 together with piko
+3.13.0-dev.1. piko's "NewX: Hide premium upsell" fails on 12.53, so turn it off there. piko
+now contains the NewX patches of the archived piko-newx. Newer versions have not been tested.
+The patch finds X's code by its structure, not by its obfuscated names, and stops with an
+error instead of producing a broken app if something doesn't match.
 
 ## Features
 
